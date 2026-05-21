@@ -1,8 +1,14 @@
 import React from "react";
 import { Cuboid } from "lucide-react";
+import { BrowserRouter, Routes, Route } from "react-router";
+import Home from "./Home";
+import About from "./About";
+import Experiences from "./Experiences";
+import Projets from "./Projets";
 const Navigation = () => {
   return (
     <div>
+      <div></div>
       <div className="flex justify-center md:justify-between items-center p-4">
         <a href="#" className="flex items-center font-bold md:text-xl">
           <Cuboid className="mr-1" />

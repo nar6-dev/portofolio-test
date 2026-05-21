@@ -44,7 +44,7 @@ const experiences = [
     company: "Meta",
     period: "Jan 2021- Août 2022",
     description: [
-      "Création d'une plateforme interne de collaboration pour les equipes.",
+      "Création d'une plateforme interne de collaboration pour les équipes.",
       "Mise en place d'une architecture scalable et optimisée. ",
     ],
     image: meta,
@@ -56,7 +56,7 @@ const experiences = [
     company: "Amazon",
     period: "Mai 2019 -Déc 2020",
     description: [
-      "Développement d'une interface utulisateur pour Amazon Web Services.",
+      "Développement d'une interface utilisateur pour Amazon Web Services.",
       " Implémentation des tests unitaires et E2E .",
     ],
     image: amazon,

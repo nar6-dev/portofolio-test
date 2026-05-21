@@ -6,20 +6,20 @@ const aboutSections = [
   {
     id: 1,
     title: "Développeur frontend",
-    description: "Je suis un développeur frontend avec une bonne expérience",
+    description: "Je suis un développeur frontend avec une bonne expérience.",
     icon: <LetterText className="text-primary scale-150" />,
   },
   {
     id: 2,
     title: "Développeur backend",
     description:
-      "Je maitrise les bases de développement backend pour créer des APIs robustes",
+      "Je maitrîse les bases de développement backend pour créer des APIs robustes.",
     icon: <CalendarSync className="text-primary scale-150" />,
   },
   {
     id: 3,
     title: "Passionné de l'UI/UX",
-    description: " Je crée des interfaces utulisateur",
+    description: " Je crée des interfaces utilisateurs.",
     icon: <Paintbrush className="text-primary scale-150" />,
   },
 ];
